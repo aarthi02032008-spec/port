@@ -1,4 +1,4 @@
-# Aarthi Anantharasu — Personal Portfolio (`aarthi.me`)
+# Aarthi Anantharasu — Personal Portfolio 
 
 A modern, responsive, accessible personal portfolio website for **Aarthi Anantharasu**, a second-year **B.E. Computer Science Engineering (AI & ML)** student at **KGiSL Institute of Technology**.
 
