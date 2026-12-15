@@ -42,16 +42,6 @@ export const PROFILE = {
     'Patient',
     'Team Player',
   ],
-  growthFocus: [
-    {
-      area: 'Spoken English & Public Speaking',
-      note: 'Actively practicing clear technical articulation and presentation confidence.',
-    },
-    {
-      area: 'Perfection vs. Productivity',
-      note: 'Learning to ship iterative milestones instead of overthinking early drafts.',
-    },
-  ],
   hobbies: [
     { label: 'Drawing', icon: 'palette' },
     { label: 'Reading Books', icon: 'book' },
