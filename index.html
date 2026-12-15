@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aarthi Anantharasu — B.E. CSE (AI &amp; ML) Student &amp; Aspiring AI/Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Aarthi Anantharasu, a second-year B.E. Computer Science Engineering (AI & ML) student at KGiSL Institute of Technology building practical solutions across AI/ML, Full-Stack Web, and Blockchain."
+    />
+    <meta
+      name="keywords"
+      content="Aarthi Anantharasu, aarthi.me, Computer Science Engineering, AI ML Student, KGiSL Institute of Technology, Python, React, Solidity, Machine Learning Portfolio, Ariyalur"
+    />
+    <meta name="author" content="Aarthi Anantharasu" />
+    <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAFAFC" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://aarthi.me/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aarthi.me/" />
+    <meta
+      property="og:title"
+      content="Aarthi Anantharasu — CSE (AI & ML) Student | Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Learning today, innovating tomorrow. Explore AI & ML, Web Development, and Blockchain projects by Aarthi Anantharasu."
+    />
+    <meta property="og:site_name" content="aarthi.me" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Aarthi Anantharasu — CSE (AI & ML) Student | Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Learning today, innovating tomorrow. Explore AI & ML, Web Development, and Blockchain projects by Aarthi Anantharasu."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('aarthi-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Aarthi Anantharasu",
+        "url": "https://aarthi.me",
+        "email": "mailto:aarthi02032008@gmail.com",
+        "jobTitle": "B.E. Computer Science Engineering (AI & ML) Student",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "KGiSL Institute of Technology"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ariyalur",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/aarthi02032008-spec",
+          "https://www.linkedin.com/in/aarthi-a-a12935377/"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-surface-light text-slate-900 antialiased selection:bg-indigo-500/20 selection:text-indigo-700 dark:bg-surface-dark dark:text-zinc-100 dark:selection:bg-indigo-400/25 dark:selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

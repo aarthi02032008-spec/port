@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aarthi Anantharasu — Resume</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 20px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+        line-height: 1.5;
+      }
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 40px 44px;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+      }
+      .toolbar {
+        max-width: 820px;
+        margin: 0 auto 14px;
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+      }
+      .btn {
+        border: 1px solid #cbd5e1;
+        background: #0f172a;
+        color: #ffffff;
+        padding: 8px 16px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      header {
+        border-bottom: 2px solid #0f172a;
+        padding-bottom: 14px;
+        margin-bottom: 18px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 26px;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        margin: 4px 0 8px;
+        font-size: 14px;
+        color: #4f46e5;
+        font-weight: 600;
+      }
+      .contact {
+        font-size: 12.5px;
+        color: #475569;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+      }
+      .contact a {
+        color: #334155;
+        text-decoration: none;
+      }
+      section {
+        margin-bottom: 16px;
+      }
+      h2 {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #334155;
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 4px;
+        margin: 0 0 10px;
+      }
+      p {
+        margin: 0 0 8px;
+        font-size: 13.5px;
+        color: #1e293b;
+      }
+      .item {
+        margin-bottom: 10px;
+      }
+      .item-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 600;
+        font-size: 13.5px;
+      }
+      .item-sub {
+        font-size: 12.5px;
+        color: #475569;
+        margin-bottom: 4px;
+      }
+      ul {
+        margin: 4px 0 0;
+        padding-left: 18px;
+        font-size: 13px;
+        color: #334155;
+      }
+      li {
+        margin-bottom: 3px;
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px 18px;
+        font-size: 13px;
+      }
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+        .toolbar {
+          display: none;
+        }
+        .page {
+          border: none;
+          padding: 0;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <button class="btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    <main class="page">
+      <header>
+        <h1>Aarthi Anantharasu</h1>
+        <div class="subtitle">B.E. Computer Science Engineering (AI &amp; ML) Student</div>
+        <div class="contact">
+          <span>Ariyalur, Tamil Nadu, India</span>
+          <span><a href="mailto:aarthi02032008@gmail.com">aarthi02032008@gmail.com</a></span>
+          <span>+91 80725 67509</span>
+          <span><a href="https://github.com/aarthi02032008-spec">github.com/aarthi02032008-spec</a></span>
+          <span><a href="https://www.linkedin.com/in/aarthi-a-a12935377/">linkedin.com/in/aarthi-a-a12935377</a></span>
+          <span><a href="https://aarthi.me">aarthi.me</a></span>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profile Summary</h2>
+        <p>
+          Second-year B.E. Computer Science Engineering (AI &amp; ML) student at KGiSL Institute of Technology (CGPA: 8.25) passionate about Artificial Intelligence, Machine Learning, Web Development, and Blockchain. Committed to continuous learning, discipline, and building practical software solutions to real-world problems.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="item">
+          <div class="item-head">
+            <span>B.E. Computer Science Engineering (AI &amp; ML) — KGiSL Institute of Technology</span>
+            <span>2025 – 2029 (Expected)</span>
+          </div>
+          <div class="item-sub">Second Year (4th Semester) · CGPA: 8.25</div>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Higher Secondary (12th) — St. Joseph's Girls Higher Secondary School</span>
+            <span>2025</span>
+          </div>
+          <div class="item-sub">Tamil Nadu State Board · Marks: 571 / 600 (95.17%) · School First (11th &amp; 12th)</div>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Secondary School (10th) — Government Higher Secondary School, Karu-Poyyur</span>
+            <span>2023</span>
+          </div>
+          <div class="item-sub">Tamil Nadu State Board · Marks: 456 / 500 (91.2%) · School First (10th)</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div><strong>Programming:</strong> HTML (Intermediate), CSS (Intermediate), Python, Java, C, SQL (Beginner)</div>
+          <div><strong>AI &amp; ML:</strong> Machine Learning, NumPy, Pandas, Scikit-learn (Beginner), Deep Learning (Learning)</div>
+          <div><strong>Web &amp; DB:</strong> Flask (Beginner), React (Learning), MySQL, SQLite</div>
+          <div><strong>Blockchain &amp; Tools:</strong> Solidity, Hardhat, Ethers.js, MetaMask, Git, GitHub, VS Code, Google Colab, Google Cloud (Basic)</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <div class="item">
+          <div class="item-head">
+            <span>MedTrust — AI Medical Crowdfunding Platform</span>
+            <span>Python, Flask, SQLite, SHA-256, AES-256</span>
+          </div>
+          <ul>
+            <li>Built an AI-assisted risk scoring, campaign verification, and donation tracking platform to improve crowdfunding transparency.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Green Campus Energy Monitor</span>
+            <span>Python, Flask, SQLite, Chart.js</span>
+          </div>
+          <ul>
+            <li>Created a role-based energy monitoring dashboard with real-time consumption charts and institutional usage reports.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Diabetes Prediction using Machine Learning</span>
+            <span>Python, Pandas, NumPy, Scikit-learn</span>
+          </div>
+          <ul>
+            <li>Implemented early diabetes risk prediction evaluated with confusion matrices and classification reports.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <span>Blockchain Projects (Visitor System, ALVENA Wallet, NFT/ERC Tokens, Crowdfunding Contract)</span>
+            <span>Solidity, Hardhat, React, Ethers.js</span>
+          </div>
+          <ul>
+            <li>Built QR-verified visitor passes, a React + Ethers.js wallet interface, NFT/ERC minting contracts, and tested crowdfunding contracts.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Achievements &amp; Certifications</h2>
+        <ul>
+          <li>School First in 10th, 11th, and 12th Standard; Thiranaivu Therivu Scholarship Recipient; Way to Success Prize Winner.</li>
+          <li>Smart India Hackathon Participant; District-Level Folk Dance Participant.</li>
+          <li>Completed Coursera coursework, hackathon certificates, and technical workshop certificates.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

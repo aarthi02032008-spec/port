@@ -1,0 +1,48 @@
+export const EDUCATION = [
+  {
+    id: 'be-cse-aiml',
+    period: '2025 – 2029 (Expected)',
+    degree: 'Bachelor of Engineering — Computer Science Engineering (AI & ML)',
+    institution: 'KGiSL Institute of Technology',
+    board: 'Autonomous / Anna University Curriculum',
+    status: 'Current · Second Year (4th Semester)',
+    scoreLabel: 'CGPA',
+    scoreValue: '8.25',
+    highlights: [
+      'Specializing in Artificial Intelligence, Machine Learning, and core Computer Science foundations.',
+      'Built 7 hands-on academic & personal projects spanning Flask, Scikit-learn, React, and Solidity.',
+      'Participated in Smart India Hackathon (SIH) and technical workshops.',
+    ],
+    current: true,
+  },
+  {
+    id: 'hsc',
+    period: '2025',
+    degree: 'Higher Secondary Certificate (12th Standard)',
+    institution: "St. Joseph's Girls Higher Secondary School",
+    board: 'Tamil Nadu State Board',
+    status: 'Completed',
+    scoreLabel: 'Marks',
+    scoreValue: '571 / 600 (95.17%)',
+    highlights: [
+      'Achieved School First in both 11th and 12th Standard.',
+      'Awarded Thiranaivu Therivu Scholarship and Way to Success Examination prize.',
+    ],
+    current: false,
+  },
+  {
+    id: 'sslc',
+    period: '2023',
+    degree: 'Secondary School Leaving Certificate (10th Standard)',
+    institution: 'Government Higher Secondary School, Karu-Poyyur',
+    board: 'Tamil Nadu State Board',
+    status: 'Completed',
+    scoreLabel: 'Marks',
+    scoreValue: '456 / 500 (91.2%)',
+    highlights: [
+      'Achieved School First in 10th Standard.',
+      'Active participant in co-curricular culture, including District-Level Folk Dance.',
+    ],
+    current: false,
+  },
+];

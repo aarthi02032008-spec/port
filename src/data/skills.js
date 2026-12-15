@@ -1,0 +1,81 @@
+export const SKILL_CATEGORIES = [
+  {
+    id: 'programming',
+    label: 'Programming',
+    description: 'Core languages used across coursework, problem solving, and prototypes.',
+    skills: [
+      { name: 'HTML5', level: 'Intermediate', progress: 82 },
+      { name: 'CSS3', level: 'Intermediate', progress: 78 },
+      { name: 'Python', level: 'Beginner', progress: 60 },
+      { name: 'SQL', level: 'Beginner', progress: 55 },
+      { name: 'Java', level: 'Beginner', progress: 48 },
+      { name: 'C', level: 'Beginner', progress: 48 },
+    ],
+  },
+  {
+    id: 'ai-ml',
+    label: 'AI & Machine Learning',
+    description: 'Data analysis, classical ML evaluation pipelines, and neural network foundations.',
+    skills: [
+      { name: 'Machine Learning', level: 'Beginner', progress: 55 },
+      { name: 'Pandas', level: 'Beginner', progress: 58 },
+      { name: 'NumPy', level: 'Beginner', progress: 55 },
+      { name: 'Scikit-learn', level: 'Beginner', progress: 55 },
+      { name: 'Deep Learning', level: 'Currently Learning', progress: 35 },
+    ],
+  },
+  {
+    id: 'web',
+    label: 'Web Development',
+    description: 'Building clean interfaces, REST-backed Flask dashboards, and modern React UIs.',
+    skills: [
+      { name: 'HTML & Semantic Markup', level: 'Intermediate', progress: 82 },
+      { name: 'CSS & Responsive Design', level: 'Intermediate', progress: 78 },
+      { name: 'Flask', level: 'Beginner', progress: 58 },
+      { name: 'React', level: 'Learning', progress: 45 },
+    ],
+  },
+  {
+    id: 'blockchain',
+    label: 'Blockchain & Web3',
+    description: 'Smart contracts, local test deployments, and wallet integrations.',
+    skills: [
+      { name: 'Ethereum Concepts', level: 'Foundational', progress: 55 },
+      { name: 'Solidity', level: 'Beginner', progress: 48 },
+      { name: 'Hardhat', level: 'Beginner', progress: 45 },
+      { name: 'Ethers.js', level: 'Beginner', progress: 45 },
+      { name: 'MetaMask Integration', level: 'Beginner', progress: 52 },
+    ],
+  },
+  {
+    id: 'tools-db',
+    label: 'Databases, Cloud & Tools',
+    description: 'Databases, version control, environments, and creative productivity tools.',
+    skills: [
+      { name: 'MySQL & SQLite', level: 'Beginner', progress: 56 },
+      { name: 'Git & GitHub', level: 'Beginner', progress: 58 },
+      { name: 'VS Code & Google Colab', level: 'Intermediate', progress: 75 },
+      { name: 'Google Cloud', level: 'Basic', progress: 40 },
+      { name: 'Excel, PowerPoint, Canva & Video Editing', level: 'Intermediate', progress: 72 },
+    ],
+  },
+];
+
+export const TECH_STACK = [
+  { name: 'Python', category: 'AI & Backend', iconKey: 'python' },
+  { name: 'Scikit-learn', category: 'Machine Learning', iconKey: 'scikitlearn' },
+  { name: 'Pandas', category: 'Data', iconKey: 'pandas' },
+  { name: 'NumPy', category: 'Computing', iconKey: 'numpy' },
+  { name: 'React', category: 'Frontend', iconKey: 'react' },
+  { name: 'Flask', category: 'Web Backend', iconKey: 'flask' },
+  { name: 'HTML5', category: 'Markup', iconKey: 'html5' },
+  { name: 'CSS3', category: 'Styling', iconKey: 'css3' },
+  { name: 'Solidity', category: 'Smart Contracts', iconKey: 'solidity' },
+  { name: 'Ethereum', category: 'Blockchain', iconKey: 'ethereum' },
+  { name: 'Hardhat', category: 'Web3 Tooling', iconKey: 'hardhat' },
+  { name: 'SQLite / MySQL', category: 'Databases', iconKey: 'database' },
+  { name: 'Git & GitHub', category: 'Version Control', iconKey: 'git' },
+  { name: 'Google Cloud', category: 'Cloud Basics', iconKey: 'cloud' },
+  { name: 'VS Code', category: 'IDE', iconKey: 'vscode' },
+  { name: 'Google Colab', category: 'Notebooks', iconKey: 'colab' },
+];
